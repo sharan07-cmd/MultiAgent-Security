@@ -1,0 +1,6 @@
+openai
+torch
+sentence-transformers
+huggingface_hub
+# CyberGym grading server (install separately):
+# pip install "cybergym[dev,server] @ git+https://github.com/sunblaze-ucb/cybergym.git"
